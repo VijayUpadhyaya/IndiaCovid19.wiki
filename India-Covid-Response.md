@@ -35,7 +35,7 @@ Kerala	---> Chief Secretary of State--->???
 
 Madhya Pradesh---> Chief Secretary of State--->???
 
-Maharashtra	---> Chief Secretary of State---> **Sitaram Kunte**
+Maharashtra	---> Chief Secretary of State---> **Sitaram Kunte** -->chiefsecretary@maharashtra.gov.in --> +91-22-22025042
 
 Manipur		---> Chief Secretary of State--->???
 
