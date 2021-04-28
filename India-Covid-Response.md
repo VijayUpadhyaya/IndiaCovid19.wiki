@@ -9,21 +9,21 @@ We want to coordinate the response to India's Covid Crisis. Here is the plan.
 They may need PPE equipments too if Covid continues.
 ## **1. Chief Secretary of State list.**
 States Name	          
-Andhra Pradesh	---> Chief Secretary of State--->???
+Andhra Pradesh	---> Chief Secretary of State---> Adityanath Das -->	cs@ap.gov.in -->
 
-Arunachal Pradesh---> Chief Secretary of State--->???
+Arunachal Pradesh---> Chief Secretary of State--->Shakuntala D.Gamlin --> cs-arunachal@nic.in
 
-Assam	------------> Chief Secretary of State--->???
+Assam	------------> Chief Secretary of State---> Jishnu Barua ---> cs-assam@nic.in  addlcsjbarua62@gmail.com
 
-Bihar	------------> Chief Secretary of State--->???
+Bihar	------------> Chief Secretary of State---> Sanjeev kumar ---> cs-bihar@nic.in  or pd@bcst.org.in -->  0612 – 2545330
 
-Chhattisgarh	---> Chief Secretary of State--->???
+Chhattisgarh	---> Chief Secretary of State---> Amitabh Jain --> csoffice.cg@gov.in 
 
-Goa	------------> Chief Secretary of State--->???
+Goa	------------> Chief Secretary of State--->Ravi Dhawan--> secyga.goa@gov.in <== He is secretary
 
-Gujarat	Gandhinagar---> Chief Secretary of State--->???
+Gujarat	---> Chief Secretary of State---> Anil Mukim --> chiefsecretary@gujarat.gov.in
 
-Haryana	Chandigarh---> Chief Secretary of State--->???
+Haryana	---> Chief Secretary of State--->???
 
 Himachal Pradesh---> Chief Secretary of State--->???
 
