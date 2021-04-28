@@ -17,53 +17,65 @@ Assam	------------> Chief Secretary of State---> Jishnu Barua ---> cs-assam@nic.
 
 Bihar	------------> Chief Secretary of State---> Sanjeev kumar ---> cs-bihar@nic.in  or pd@bcst.org.in -->  0612 – 2545330
 
+Chandigarh (union Territories) ---> Administrator ---> adcgovpb@gmail.com 
 Chhattisgarh	---> Chief Secretary of State---> Amitabh Jain --> csoffice.cg@gov.in 
 
-Goa	------------> Chief Secretary of State--->Ravi Dhawan--> secyga.goa@gov.in <== He is secretary
+Dadra And Nagar Haveli and Daman And Diu (union Territories) --->  administrator-dnh@nic.in 
+Goa	------------> Chief Secretary of State--->Ravi Dhawan--> secyga.goa@gov.in <== He is secretary. For Chief Secretary cs-goa@nic.in 
 
 Gujarat	---> Chief Secretary of State---> Anil Mukim --> chiefsecretary@gujarat.gov.in
 
-Haryana	---> Chief Secretary of State---> Vijai Vardhan --> vijaivardhan@hry.nic.in
+Haryana	---> Chief Secretary of State---> Vijai Vardhan --> vijaivardhan@hry.nic.in and cs@hry.nic.in   
 
-Himachal Pradesh---> Chief Secretary of State--->???
+Himachal Pradesh---> Chief Secretary of State--->Anil Kumar Khachi----> cs-hp@nic.in
 
-Jharkhand---> Chief Secretary of State--->???
+Jharkhand---> Chief Secretary of State---> Sukhdev Singh ---> cs-jharkhand@nic.in
 
-Karnataka---> Chief Secretary of State--->???
+Jammu and Kashmir (union Territories)--> cs-jandk@nic.in 
 
-Kerala	---> Chief Secretary of State--->???
+Karnataka---> Chief Secretary of State---> T M Vijay Bhaskar ---> cs@karnataka.gov.in 
 
-Madhya Pradesh---> Chief Secretary of State--->???
+Kerala	---> Chief Secretary of State---> Dr. Vishwas Mehta --> chiefsecy@kerala.gov.in 
+
+Ladakh (union Territories)---> Administrator ---> narulau@ias.nic.in,  advisor-lg-ladakh@gov.in 
+
+Lakshadweep (union Territories)-->Administrator ---> Lk-advisor@gov.in,  lk-admin@nic.in 
+
+Madhya Pradesh---> Chief Secretary of State--->Iqbal Singh Bains --> cs@maharashtra.gov.in 
 
 Maharashtra	---> Chief Secretary of State---> **Sitaram Kunte** -->chiefsecretary@maharashtra.gov.in --> +91-22-22025042
 
-Manipur		---> Chief Secretary of State--->???
+Manipur		---> Chief Secretary of State---> cs-manipur@nic.in
 
-Meghalaya	---> Chief Secretary of State--->???
+Meghalaya	---> Chief Secretary of State--->cso-meg@nic.in
 
-Mizoram. 	---> Chief Secretary of State--->???
+Mizoram. 	---> Chief Secretary of State--->cs_miz@rediffmail.com 
 
-Nagaland	---> Chief Secretary of State--->???
+Nagaland	---> Chief Secretary of State--->csngl@nic.in 
 
-Odisha	        ---> Chief Secretary of State--->???
+NCT of Delhi (Union Territories)-->Administrator--> Sh. Vijay Kumar Dev ---> csdelhi@nic.in 
 
-Punjab	        ---> Chief Secretary of State--->???
+Odisha	        ---> Chief Secretary of State--->csori@nic.in 
 
-Rajasthan	 ---> Chief Secretary of State--->???
+Puducherry --> Administrator ---> Sh. Ashwani Kumar. --> cs.pon@nic.in 
 
-Sikkim		 ---> Chief Secretary of State--->???
+Punjab	        ---> Chief Secretary of State---> cs@punjabmail.gov.in
 
-Tamil Nadu	 ---> Chief Secretary of State--->???
+Rajasthan	 ---> Chief Secretary of State---> csraj@rajasthan.gov.in
 
-Telangana	 ---> Chief Secretary of State--->???
+Sikkim		 ---> Chief Secretary of State---> cs-skm@hub.nic.in
 
-Tripura	  ---> Chief Secretary of State--->???	
+Tamil Nadu	 ---> Chief Secretary of State---> cs@tn.gov.in
 
-Uttar Pradesh	  ---> Chief Secretary of State--->???
+Telangana	 ---> Chief Secretary of State---> cs@telangana.gov.in
 
-Uttarakhand	 ---> Chief Secretary of State--->???
+Tripura	  ---> Chief Secretary of State---> cs-tripura@nic.in
+
+Uttar Pradesh	  ---> Chief Secretary of State---> csup@nic.in
+
+Uttarakhand	 ---> Chief Secretary of State---> cs-uttarakhand@nic.in and chiefsecyuk@gmail.com
 	
-West Bengal.      ---> Chief Secretary of State--->???
+West Bengal.      ---> Chief Secretary of State---> cs-westbengal@nic.in 
 
 ## **2. Supplier's list** 
 
