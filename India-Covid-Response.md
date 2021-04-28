@@ -23,7 +23,7 @@ Goa	------------> Chief Secretary of State--->Ravi Dhawan--> secyga.goa@gov.in <
 
 Gujarat	---> Chief Secretary of State---> Anil Mukim --> chiefsecretary@gujarat.gov.in
 
-Haryana	---> Chief Secretary of State--->???
+Haryana	---> Chief Secretary of State---> Vijai Vardhan --> vijaivardhan@hry.nic.in
 
 Himachal Pradesh---> Chief Secretary of State--->???
 
